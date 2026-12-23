@@ -1,0 +1,23 @@
+Họ tên: Bùi Hải Đăng
+Mã sinh viên: B26DTCN125
+Lớp: CNTT2
+Mã đề A
+
+Câu 1: 
+Nguyên nhân: index.html tải được (200) nên có chữ, nhưng href="style.css" sai đường dẫn (404) vì file nằm ở css/style.css.
+
+Sửa <link>: <link rel="stylesheet" href="css/style.css">
+
+Elements & lưu lâu dài: Sửa trong Elements chỉ tạm thời, tải lại sẽ mất. Lưu lâu dài: sửa trực tiếp trong file css/style.css hoặc index.html rồi lưu.
+
+
+Câu 2: 
+Ban đầu: /tim?buoi=sang (input thiếu name, checkbox chưa tích).
+
+Nguyên nhân mất checkbox: Checkbox không checked thì trình duyệt không gửi dữ liệu.
+
+
+Câu 3: 
+Màu: A là teal (.note ưu tiên cao hơn p), B là purple (chỉ khớp với p).
+
+Thêm cuối CSS: p.note { color: navy; } hoặc .note { color: navy; } vì đứng sau ghi đè.
